@@ -67,6 +67,7 @@ Ce dépôt sert de point d'entrée vers mes projets, mon expérience professionn
 
 **Applications et développement**
 
+- [assistant-agricole-ellmer](https://github.com/niampa-abdoulfataho/assistant-agricole-ellmer) : chatbot Shiny (R) sur l'agriculture au Burkina Faso, construit avec ellmer (tool calling multi-sources) et un pipeline RAG (ragnar) pour ancrer les réponses dans de vraies fiches techniques.
 - [bibliotheque-django](https://github.com/niampa-abdoulfataho/bibliotheque-django) : application web Django de gestion de bibliothèque (authentification, CRUD, recherche, filtrage).
 - [Shiny-App-Project-Analytics-Strategy-Partners](https://github.com/niampa-abdoulfataho/Shiny-App-Project-Analytics-Strategy-Partners) : application R Shiny de collecte et d'analyse de données pour le Ministère des Sports, de la Jeunesse et de l'Emploi.
 - [afn-projet-pm25](https://github.com/niampa-abdoulfataho/afn-projet-pm25) : application Streamlit de prédiction du niveau de pollution (projet Smart City).
